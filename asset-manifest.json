@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/prioritise-it/static/css/main.d55b18d0.css",
+    "main.css": "/prioritise-it/static/css/main.ae2faa24.css",
     "main.js": "/prioritise-it/static/js/main.c4a47412.js",
     "static/js/453.4178bbb0.chunk.js": "/prioritise-it/static/js/453.4178bbb0.chunk.js",
     "index.html": "/prioritise-it/index.html",
-    "main.d55b18d0.css.map": "/prioritise-it/static/css/main.d55b18d0.css.map",
+    "main.ae2faa24.css.map": "/prioritise-it/static/css/main.ae2faa24.css.map",
     "main.c4a47412.js.map": "/prioritise-it/static/js/main.c4a47412.js.map",
     "453.4178bbb0.chunk.js.map": "/prioritise-it/static/js/453.4178bbb0.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d55b18d0.css",
+    "static/css/main.ae2faa24.css",
     "static/js/main.c4a47412.js"
   ]
 }
