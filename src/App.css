@@ -1,38 +1,46 @@
 .App {
-  text-align: center;
+    text-align: center;
+    background-color: #282c34;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: calc(10px + 2vmin);
+    color: white;
+    padding-top: 2em;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.QuoteSection {
+    font-size: calc(6px + 2vmin);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.PrioritiesSubtitle {
+    margin-top: 3em;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.PriorityItemLabel {
+    margin-right: 1em;
+    background-color: #4b5261;
+    padding: 0.5em;
+    /* border: 2px solid black; */
+    border-radius: 100%;
+    display: inline-block;
+    width: 1em;
 }
 
-.App-link {
-  color: #61dafb;
+.PriorityItemInput {
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 0.5em;
+    margin-top: 1em;
+    width: 50vw;
+    background-color: #3e434f;
+    color: white;
+    text-align: center;
+    font-size: calc(10px + 2vmin);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.PriorityItemInput:hover {
+    background-color: #4b5261;
 }
