@@ -2,12 +2,27 @@ import "./App.css";
 import { useState } from "react";
 
 function App() {
-    const [priorities, setPriorities] = useState(["", "", ""]);
+    const [priorities, setPriorities] = useState([
+        { task: "", isComplete: false },
+        { task: "", isComplete: false },
+        { task: "", isComplete: false }
+    ]);
 
     const handleUpdatePriorities = ({ target: { name, value } }) => {
         const newPriorities = priorities.map((p, idx) => {
             if (idx == name) {
-                return value;
+                return { task: value, isComplete: p.isComplete };
+            } else {
+                return p;
+            }
+        });
+        setPriorities(newPriorities);
+    };
+
+    const handleCompleteTask = i => {
+        const newPriorities = priorities.map((p, idx) => {
+            if (idx === i) {
+                return { task: p.task, isComplete: !p.isComplete };
             } else {
                 return p;
             }
@@ -20,8 +35,8 @@ function App() {
             <h1>Prioritise It!</h1>
             <div className="QuoteSection">
                 <blockquote className="InspirationalQuote">
-                    If you have more than three priorities, you have no
-                    priorities.
+                    "If you have more than three priorities, you have no
+                    priorities."
                 </blockquote>
                 <p className="InspirationalQuoteAttrib">
                     - Jim Collins, <cite>Good to Great</cite>
@@ -33,17 +48,22 @@ function App() {
             <div>
                 {priorities.map((p, idx) => {
                     return (
-                        <div className="PriorityItem">
-                            <label className="PriorityItemLabel">
-                                {idx}
-                            </label>
+                        <div key={idx} className="PriorityItem">
                             <input
-                                key={idx}
                                 name={idx}
-                                className="PriorityItemInput"
-                                value={p}
+                                className={`PriorityItemInput ${p.isComplete
+                                    ? "PriorityItemInputComplete"
+                                    : null}`}
+                                value={p.task}
                                 onChange={handleUpdatePriorities}
+                                disabled={p.isComplete}
                             />
+                            <button
+                                className="PriorityItemButton"
+                                onClick={() => handleCompleteTask(idx)}
+                            >
+                                ✓
+                            </button>
                         </div>
                     );
                 })}

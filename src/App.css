@@ -19,16 +19,6 @@
     margin-top: 3em;
 }
 
-.PriorityItemLabel {
-    margin-right: 1em;
-    background-color: #4b5261;
-    padding: 0.5em;
-    /* border: 2px solid black; */
-    border-radius: 100%;
-    display: inline-block;
-    width: 1em;
-}
-
 .PriorityItemInput {
     border: 2px solid black;
     border-radius: 20px;
@@ -43,4 +33,33 @@
 
 .PriorityItemInput:hover {
     background-color: #4b5261;
+}
+
+.PriorityItemInputComplete {
+    background-color: #5dc05b;
+    color: black;
+}
+
+.PriorityItemInputComplete:hover {
+    background-color: #5dc05b;
+}
+
+.PriorityItemButton {
+    background-color: #3e434f;
+    font-size: calc(10px + 2vmin);
+    padding: 0.3em;
+    margin-left: 1em;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 3px 3px black;
+    transform: translate(-3px, -3px);
+}
+
+.PriorityItemButton:hover {
+    background-color: #4b5261;
+}
+
+.PriorityItemButton:active {
+    transform: translate(0);
+    box-shadow: none;
 }
